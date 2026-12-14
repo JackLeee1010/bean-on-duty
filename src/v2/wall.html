@@ -1,0 +1,16 @@
+    <section id="wall" class="wall wrap" aria-labelledby="wall-title">
+      <div class="section-heading">
+        <h2 id="wall-title" lang="en">Your Terroir</h2>
+        <button class="wall-help" type="button" data-act="help" aria-label="如何获得免费抽取机会" aria-haspopup="dialog">?</button>
+      </div>
+      <div class="wall-forms">
+        <form class="workflow-form" data-form="post">
+          <label>晒晒我的咖啡豆<input type="file" name="image" accept="image/*" required></label>
+          <label>今天它怎么样了<input name="text" maxlength="140" placeholder="选填"></label>
+          <button class="button" type="submit">公开发布晒图</button>
+          <p class="form-error" role="alert" hidden></p>
+        </form>
+        <p id="wall-note" role="status" tabindex="-1">仅公开选中的照片、配文及留言。订单资料只在订单中显示。</p>
+      </div>
+      <div id="wall-posts"><p class="empty-wall">正在加载晒图…</p></div>
+    </section>

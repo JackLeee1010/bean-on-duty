@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f5ec">
+  <title>代班豆 · Bean on Duty</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand-group">
+        <a class="brand" href="#top" aria-label="代班豆首页">
+          <span class="bean-mark" aria-hidden="true"></span>
+          <span><strong>代班豆</strong><small>BEAN ON DUTY</small></span>
+        </a>
+        <div class="brand-credits">
+          <span>作者：JackLeee</span>
+          <span>咨询商务合作：V：rrrrlhy</span>
+        </div>
+      </div>
+      <nav aria-label="页面导航">
+        <a class="nav-link" href="#shop">挑一颗豆</a>
+        <a class="nav-link" href="#cafe">到店体验</a>
+        <button class="quiet order-button" type="button" data-act="orders">我的取货单</button>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="kicker"><span class="live-dot"></span> 咖啡店限定 · 桌面手办</p>
+          <h1 id="hero-title">你先喝咖啡，<br>我替你上班<span>。</span></h1>
+          <p class="intro">午休搭个伴，下班带回工位。<br>挑一颗像你的豆，再给它换上今天的表情。</p>
+          <a class="button hero-cta" href="#shop">挑一颗代班豆 <span aria-hidden="true">↗</span></a>
+          <p class="hero-price"><b>¥59</b> 入职礼包 <span></span> 门店自取</p>
+        </div>
+        <div class="hero-stage">
+          <div class="hero-orbit" aria-hidden="true"></div>
+          <img class="hero-bean" src="@@HERO@@" alt="坐在咖啡杯杯沿的总裁豆，旁边插着蓝色小鱼状态棒">
+          <div class="hero-tag">
+            <span class="tag-code">ENTJ–S01</span>
+            <span>总裁豆 · 摸鱼</span>
+            <strong>“这是战略性休息。”</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="featured wrap" aria-labelledby="featured-title">
+      <div class="section-heading">
+        <h2 id="featured-title">今日在岗</h2>
+        <p>四款门店推荐搭配，点一款就能试配。</p>
+      </div>
+      <div id="featured-cards" class="featured-grid"></div>
+    </section>
+    <section id="shop" class="shop" aria-labelledby="shop-title">
+      <div class="wrap">
+        <div class="section-heading shop-heading">
+          <h2 id="shop-title">今天，你是哪颗豆？</h2>
+          <p>16 个角色 × 10 种状态</p>
+        </div>
+        <div class="builder">
+          <div class="preview-column">
+            <article class="preview" aria-label="手办预览">
+              <div id="preview-stage" class="preview-stage">
+                <div class="preview-top"><span id="preview-family"></span><span id="preview-code"></span></div>
+                <canvas id="preview-canvas" width="840" height="720" role="img" aria-label="所选代班豆手办示意图"></canvas>
+              </div>
+              <div class="badge-copy">
+                <div class="badge-name"><h3 id="preview-name"></h3><span id="preview-status" class="status-pill"></span></div>
+                <p id="preview-quote"></p>
+                <button type="button" class="text-button" data-act="save">保存今日工牌 <span aria-hidden="true">↓</span></button>
+              </div>
+            </article>
+            <div class="pairing"><span aria-hidden="true">☕</span><div><small>店员推荐搭配 · 饮品另点</small><strong id="pairing-name"></strong></div></div>
+          </div>
+          <div class="controls">
+            <div class="step-title"><h3>选角色</h3><span>看昵称或按 MBTI 挑</span></div>
+            <div id="families" class="families" aria-label="咖啡系列"></div>
+            <div id="people" class="people" aria-label="角色"></div>
+            <p id="character-detail" class="character-detail"></p>
+            <div class="step-title status-title"><h3>换个状态</h3><span>表情和状态棒一起换</span></div>
+            <div id="states" class="states" aria-label="状态"></div>
+            <button class="text-button preview-jump" type="button" data-act="preview">↑ 查看刚选好的搭配</button>
+            <div class="purchase">
+              <div><strong class="price">¥59</strong><b>入职礼包</b><p>门店自取 · 饮品另点</p></div>
+              <button class="button" type="button" data-act="checkout">带它回工位 <span aria-hidden="true">↗</span></button>
+            </div>
+            <p class="box-contents">内含手办、杯碟、状态套件、双面工牌和外带盒。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="cafe" class="cafe wrap" aria-labelledby="cafe-title">
+      <div class="section-heading">
+        <h2 id="cafe-title">咖啡店里怎么玩</h2>
+      </div>
+      <div class="cafe-grid">
+        <article><span>点单台</span><h3>先看样品</h3><p>点咖啡时看一眼柜台样品，扫码挑一个像自己的角色。</p></article>
+        <article><span>取餐区</span><h3>请店员换状态</h3><p>把选好的工牌给店员看。店员按搭配装上表情和状态棒。</p></article>
+        <article><span>咖啡桌</span><h3>陪你坐一会儿</h3><p>店内样品可以摆在咖啡旁拍照，离店前归还。想带走可下单买入职礼包。</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><span class="bean-mark" aria-hidden="true"></span><span><strong>代班豆</strong><small>BEAN ON DUTY</small></span></a>
+      <p>咖啡店合作演示 · 手办杯与状态棒仅作装饰</p>
+      <button class="text-button" type="button" data-act="staff">店员演示 <span aria-hidden="true">↗</span></button>
+    </div>
+  </footer>
+  <dialog id="dialog" aria-label="代班豆订单"></dialog>
+  <script>const proposal = /* PROPOSAL */;</script>
+  <script>/* FIGURE */</script>
+  <script>/* APP */</script>
+</body>
+</html>
